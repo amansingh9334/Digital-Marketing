@@ -1,35 +1,41 @@
 # VYRO — Move Smart. Live Better.
 **ADOBE Digital Marketing Campaign Project | Academic simulation**
 
-VYRO is a hypothetical lifestyle and wearable technology brand. This repository includes a responsive campaign landing page and a 30-day digital marketing blueprint for the concept product, **VYRO Active One Smartwatch**.
+VYRO is a hypothetical lifestyle and wearable technology brand. This repository contains the brand website, campaign dashboard, strategy, creative examples, content calendar and measurement plan for the concept product **VYRO Active One Smartwatch**.
 
 ## Dashboard preview
-
 ![VYRO digital marketing campaign dashboard](assets/vyro-dashboard-preview.svg)
 
-[Open the interactive campaign dashboard](dashboard.html)
+**[Open the interactive campaign dashboard](dashboard.html)** · **[Open the brand website](index.html)**
 
-## Run locally
-Download or clone the repository and open index.html in a browser. No build tools are required.
-
-## Files
-- index.html — responsive brand and campaign landing page
-- dashboard.html — interactive 30-day campaign dashboard
-- assets/vyro-dashboard-preview.svg — dashboard preview image
-- styles.css — visual identity and responsive layouts
-- script.js — mobile navigation interaction
-- campaign-plan.md — objectives, STP, positioning, channel strategy, 30-day calendar, ₹1,00,000 budget, sample creatives, influencer plan, KPIs, tracking and risk mitigation
+## Complete project files
+| File | What it contains |
+|---|---|
+| `index.html` | Responsive VYRO brand and campaign landing page |
+| `styles.css` | Visual identity and responsive website styling |
+| `script.js` | Mobile navigation interaction |
+| `dashboard.html` | Interactive 30-day campaign dashboard and budget visualisation |
+| `campaign-plan.md` | Objectives, STP, positioning, channel strategy, budget, influencers, KPIs and risks |
+| `content-calendar.md` | Day-by-day 30-day social content calendar |
+| `creative-pack.md` | Reel storyboard, carousel copy, search ads, Meta copy, LinkedIn post and creator brief |
+| `measurement-plan.md` | KPI definitions, UTM convention, weekly reporting template and optimisation rules |
+| `submission-checklist.md` | Project deliverables and presentation checklist |
+| `assets/vyro-dashboard-preview.svg` | Dashboard preview image displayed above |
 
 ## Campaign snapshot
 - Brand: VYRO
 - Product: Active One Smartwatch (hypothetical)
 - Tagline: Move Smart. Live Better.
-- Audience: College students and young professionals, 18–35
+- Audience: College students (18–24) and young professionals (25–35)
 - Duration: 30 days
 - Proposed budget: ₹1,00,000
+- Proposed planning targets: reach 100,000–150,000; impressions 200,000–300,000; 2,000–3,000 landing-page sessions; 4,000 social engagements; 150–250 challenge sign-ups.
+
+## Run locally
+Clone or download the repository and open `index.html` in a browser. No build tools are required. The dashboard is available at `dashboard.html`.
 
 ## Academic disclosure
-VYRO and Active One are fictional concepts. Product details and campaign KPIs are illustrative planning assumptions. No ads have been purchased, no creators contracted and no product is available for sale. The website does not collect personal information.
+VYRO and Active One are fictional concepts. Product details and campaign KPIs are illustrative planning assumptions. No ads have been purchased, no creators contracted and no product is available for sale. Targets are not actual results or guarantees. The website does not collect personal information.
 
 ## Publish with GitHub Pages
-Open repository Settings → Pages → Build and deployment → Deploy from a branch. Select main and /(root), then save.
+Open repository **Settings → Pages → Build and deployment → Deploy from a branch**. Select `main` and `/(root)`, then save.
