@@ -3,10 +3,13 @@
 
 VYRO is a hypothetical lifestyle and wearable technology brand. This repository contains the brand website, campaign dashboard, strategy, creative examples, content calendar and measurement plan for the concept product **VYRO Active One Smartwatch**.
 
-## Dashboard preview
-![VYRO digital marketing campaign dashboard](assets/vyro-dashboard-preview.svg)
+## Dashboard sample image
 
-**[Open the interactive campaign dashboard](dashboard.html)** · **[Open the brand website](index.html)**
+The image below is a visual sample of the interactive VYRO campaign dashboard, including proposed campaign KPIs, budget allocation and platform strategy.
+
+![VYRO digital marketing campaign dashboard sample](assets/vyro-dashboard-preview.svg)
+
+**[Open the interactive campaign dashboard](dashboard.html)** · **[View the dashboard sample image](assets/vyro-dashboard-preview.svg)** · **[Open the brand website](index.html)**
 
 ## Complete project files
 | File | What it contains |
@@ -20,7 +23,7 @@ VYRO is a hypothetical lifestyle and wearable technology brand. This repository 
 | `creative-pack.md` | Reel storyboard, carousel copy, search ads, Meta copy, LinkedIn post and creator brief |
 | `measurement-plan.md` | KPI definitions, UTM convention, weekly reporting template and optimisation rules |
 | `submission-checklist.md` | Project deliverables and presentation checklist |
-| `assets/vyro-dashboard-preview.svg` | Dashboard preview image displayed above |
+| `assets/vyro-dashboard-preview.svg` | Dashboard sample image displayed above |
 
 ## Campaign snapshot
 - Brand: VYRO
